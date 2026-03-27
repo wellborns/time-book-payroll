@@ -1,0 +1,4 @@
+# Ignore any local secrets or config files
+*.env
+secrets.json
+local.properties
